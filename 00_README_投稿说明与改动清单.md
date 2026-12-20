@@ -132,8 +132,8 @@ S5 Part 2 的算法（可复核）：
    - **两处批号均已在 v1.2 写入正文与 Declarations**，无残留占位符。
 
 2. **作者贡献与署名**
-   - `05_Declarations/CRediT_and_author_confirmation.md` 已按 ICMJE/CRediT 起草，需每位作者逐条确认（尤其 XZ / SY / YR 的具体贡献）
-   - 通讯作者双署（Rui Jin + Yan Gao）与原稿一致；`†These authors contributed equally` 的表述需二人确认是否保留
+   - `05_Declarations/CRediT_and_author_confirmation.md` 已按 ICMJE/CRediT 起草，需每位作者逐条确认（XZ / SY / LX 的具体贡献；YR 不参加署名）
+   - 通讯作者双署（Rui Jin + Yan Gao）；`†` 已在正文与题页统一标注为 joint corresponding authors，不再使用 equal contribution 表述
 
 ---
 

@@ -15,7 +15,7 @@ A secondary analysis of one site's return from the Chinese Neonatal Network (CHN
 Analysis sets, in the order used:
 
 1. Four-group comparison: all 384 infants, with infants whose maternal exposure fields were missing or recorded as unknown counted as unexposed so that the full denominator is preserved.
-2. Simultaneous model: 373 infants with complete exposure and covariate data; the nine infants of unknown exposure status are excluded here.
+2. Simultaneous model: 373 infants; eleven infants were excluded for missing covariates. The nine infants of unknown exposure status were counted as unexposed in the four-group comparison.
 3. MIMIC-III external comparison: 7,992 neonatal admissions, of which 4,948 have a recorded birth weight, 149 of them exposed.
 4. MIMIC-IV external comparison (added in v1.2): 13,729 neonatal intensive-care admissions, 13,112 with a birth-weight DRG band, 546 exposed.
 
@@ -101,7 +101,7 @@ Seven amendments, all recorded in the original plan. None of them altered a hypo
 | 2026-12-07 | Removed the multivariable Mendelian randomisation (MVMR) analysis and all of its output from the genetic layer, from the Methods, the Results and the supplementary tables | The analysis set the cross-liability association to zero and fitted no intercept, so its coefficients were identical to the single-variable inverse-variance estimate while its standard errors were inflated three- to four-fold by the residual variance. It could not answer the conditional question it appeared to answer, and reporting it as MVMR would have been a methodological misuse | None. No MVMR estimate entered any primary result, table or abstract |
 | 2026-12-07 | Added a second external comparison in MIMIC-IV, using the APR-DRG birth-weight band as an ordinal outcome | The diabetes pathway had one external database; a second, in a different coding era and with a different recording mechanism, was available and tests the direction of the association | None on the primary results. Reported separately, with the banded outcome explicitly stated to be incomparable in size with the gram-scale estimates |
 | 2026-12-07 | Added two sensitivity analyses: exclusion of the nine infants of unknown exposure status, and standard errors clustered on the mother (349 clusters, 24 twin pairs) | Twins were counted as individual infants and non-independence was not previously tested | Four-group differences changed by 2 g or less; the pathway contrast interval moved from -512.1 to -302.9 to -513.3 to -301.7; the product term P = 0.031 to 0.026. No conclusion changed |
-| 2026-12-07 | Stated how the nine infants of unknown exposure status are handled: counted as unexposed in the four-group comparison, excluded from the simultaneous model (n = 373) | The original plan did not specify it | Reference group 268 including them, 259 excluding them; results unchanged |
+| 2026-12-07 | Stated how the nine infants of unknown exposure status are handled: counted as unexposed in the four-group comparison; the simultaneous model (n = 373) excluded eleven infants for missing covariates | The original plan did not specify it | Reference group 268 including them, 259 excluding them; results unchanged |
 
 ### 7.3 What was not changed
 
