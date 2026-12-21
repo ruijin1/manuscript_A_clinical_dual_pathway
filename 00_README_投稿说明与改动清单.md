@@ -398,3 +398,10 @@ Limitations 第一段开头写 "The structural limitations are **five**"，但�
 - **MR-RAPS 加固**（回应"高 I² + 剔除位点有生物学意义"）：用本机真实 harmonised 数据（未剔除任何工具）跑 MR-RAPS（t 分布稳健似然），四个 release 全显著为正且与 IVW 同量级：R5 +0.076 (0.001–0.150)、R9 +0.107 (0.060–0.155)、R10 +0.087 (0.036–0.138)、R11 +0.096 (0.049–0.144)；MR-Egger 截距 p=0.66/0.54/0.38/0.17，不支持定向多效性。
 - 落地：Methods 加方法句 + Results 加结果段 + ref 21（Zhao 2020 MR-RAPS）+ S6 新增 Part 3（13 列）+ Additional file 2 描述 + code zip 加 `mr_raps_robust_20261221.py`（43→44 条目，README_CODE 同步，testzip 通过）。摘要与核心数字未动。
 - 脚本：`02-脚本/mr_raps_robust_20261221.py`、`add_raps_to_A_20261221.py`、`add_s6_raps_20261221.py`、`add_raps_script_to_zip_20261221.py`、`fix_A_pruning_20261221.py`。
+
+---
+
+## 2026-12-22 Fig 5 图注补 MR-RAPS 指向
+
+- 图注末尾新增一句 "An additional specification retaining all instruments (MR-RAPS; Additional file 2, Table S6) gave concordant positive estimates."，使图注与正文/S6 的 RAPS 证据闭环。
+- 决定**不改图本身**：RAPS 的 95% CI 比图上现有 IVW 点宽 3-5 倍（R5 下限 0.0011 几乎贴零线），画入会拉宽横轴、显得该规格不精确，反给审稿人把柄；图注明确指向 S6 即可，无图文不符。脚本 `add_fig5_caption_raps_20261222.py`，桌面 md/docx + D 盘镜像 md/docx 四处同步，md5 一致，数字/摘要/图未动。
