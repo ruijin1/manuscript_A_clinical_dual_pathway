@@ -15,7 +15,7 @@ Python 3.13. Dependencies: numpy, pandas, scipy, statsmodels, scikit-learn, matp
 | `sap_interaction_test.py`, `sap_interaction_binary.py` | The two regression interaction formulations (continuous and binary) |
 | `sap_power_calcs.py` | Power, minimum detectable effect, and the sample size required to exclude cancellation (167 co-exposed infants; ~3,400-infant cohort) |
 | `sap_chnn_old_pooling.py`, `sap_chnn_pooled_effect.py` | Mergeability audit of the two recruitment batches and pooled effect |
-| `mr_layer1_pipeline.py`, `mr_upgrade_pipeline.py`, `mr_fetal_vs_maternal.py`, `mr_diagnostics.py`, `mr_outlier_robust.py` | Two-sample Mendelian randomisation (FinnGen gestational diabetes → EGG birth weight); maternal vs fetal genotype contrast; sensitivity analyses |
+| `mr_layer1_pipeline.py`, `mr_upgrade_pipeline.py`, `mr_fetal_vs_maternal.py`, `mr_diagnostics.py`, `mr_outlier_robust.py`, `mr_raps_robust_20261221.py` | Two-sample Mendelian randomisation (FinnGen gestational diabetes → EGG birth weight); maternal vs fetal genotype contrast; pleiotropy-robust MR-RAPS and Egger-intercept checks that remove no instrument; sensitivity analyses |
 | `coloc_egg_fetal.py`, `coloc_egg_fetal2.py` | Colocalisation of the diabetes instrument with birth-weight loci |
 | `clustering_and_unknown_exposure_A.py` | Maternal-cluster robust variance (349 clusters) and the unknown-exposure sensitivity analysis |
 | `build_figures_A.py` | Figures 1–5 and Supplementary Figures S1–S2 (17 cm, 600 dpi, PNG + PDF) |
