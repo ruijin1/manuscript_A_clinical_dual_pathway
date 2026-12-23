@@ -1,5 +1,7 @@
 # 论文 A｜子包说明与投稿清单
 
+> **2026-12-23 改投说明**：主投期刊由 *BMC Pediatrics* 调整为 *BMC Pregnancy and Childbirth*（命中率 62–70%）；仅改 Cover letter 抬头与文件名，正文、数字、图表、补充表、代码及 Zenodo DOI 均不变。下方部分历史核对记录仍保留当时期刊名，属留档。
+
 **拆自**：`投稿包_SciRep_双通路三层设计_20261007/01_Manuscript/Manuscript_three-layer_triangulation_v1.6`
 **拆分日期**：2026-12-07
 **本包内容**：母稿的「临床线」——CHNN 四组双通路 + 抵消 + 效应修饰，MIMIC-III 糖尿病支作外部一致性，MR ↑ 通路作方向支持。
@@ -20,7 +22,7 @@
 
 | 顺位 | 期刊 | 理由 | 备注 |
 |---|---|---|---|
-| 主投 | **BMC Pediatrics** | 临床问题直接、读者对口、对单中心队列与观察性设计友好 | 摘要按结构化 Background/Methods/Results/Conclusions，≤350 词 |
+| 主投 | **BMC Pregnancy and Childbirth** | 临床问题直接、读者对口、对单中心队列与观察性设计友好 | 摘要按结构化 Background/Methods/Results/Conclusions，≤350 词 |
 | 备选 1 | Pediatric Research | 新生儿/发育起源方向权重高 | 需缩短 Discussion，正文压到 ~4,000 词 |
 | 备选 2 | Journal of Perinatology | 极早产儿临床队列常见 | 偏好更短的 Methods |
 
@@ -37,7 +39,7 @@ manuscript_A_clinical_dual_pathway/
 │   ├── Manuscript_A_dual_pathway_birth_weight_v1.6.docx   ← 投稿用
 │   └── Manuscript_A_dual_pathway_birth_weight_v1.6.md     ← 源文件
 ├── 02_CoverLetter/
-│   └── CoverLetter_A_BMCPediatrics.md / .docx
+│   └── CoverLetter_A_BMCPregnancyAndChildbirth.md / .docx
 ├── 03_Figures/                             （投稿主图，按引用顺序命名）
 │   ├── Fig1_Design
 │   ├── Fig2_Four_group_birthweight
