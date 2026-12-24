@@ -1,6 +1,6 @@
 # CRediT 作者贡献与署名确认表 — Manuscript A
 
-**稿件**：Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal cancellation control
+**稿件**：Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal additivity check
 
 **用途**：投稿系统需逐项填写 CRediT；本表为草稿，**须由每位作者本人确认后**再录入系统。
 

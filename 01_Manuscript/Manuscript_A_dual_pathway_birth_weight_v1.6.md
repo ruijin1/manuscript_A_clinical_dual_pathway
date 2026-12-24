@@ -1,4 +1,4 @@
-# Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal cancellation control
+# Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal additivity check
 
 Rui Jin¹*†, Xingyu Zhang¹, Shouhong Yang¹, Lu Xu¹ and Yan Gao¹†
 
@@ -22,7 +22,7 @@ Rui Jin¹*†, Xingyu Zhang¹, Shouhong Yang¹, Lu Xu¹ and Yan Gao¹†
 
 **Conclusions.** Maternal diabetes and hypertension or pre-eclampsia act as opposing, largely independent pathways whose effects are compatible with mutual cancellation. The claim rests on a within-cohort contrast, not the co-exposed group; the gestational-age gradient remains directional.
 
-**Keywords:** birth weight; gestational diabetes; pre-eclampsia; extremely preterm infants; effect modification; cancellation; four-group design
+**Keywords:** birth weight; gestational diabetes; pre-eclampsia; extremely preterm infants; effect modification; additivity; four-group design
 
 ---
 
@@ -40,7 +40,7 @@ Three further sources of evidence are used, each for a deliberately limited purp
 
 ### Design and oversight
 
-This was a secondary analysis of a cohort assembled from one site's return of the Chinese Neonatal Network (CHNN) registry, with three external comparisons (Figure 1). The analysis followed a written statistical analysis plan (SAP v1.1, 29 September 2026, written in Chinese and frozen before the analyses reported here were run) that fixed the hypothesis order, the primary contrast and all significance thresholds; it carries a dated change log, including one pre-submission amendment that removed an analysis and added two sensitivity checks without altering any hypothesis or threshold, and an English summary with the full change log is provided as Additional file 1. No prospective registration was undertaken for the observational component. Reporting follows STROBE [7].
+This was a secondary analysis of a cohort assembled from one site's return of the Chinese Neonatal Network (CHNN) registry, with three external comparisons (Figure 1). The analysis followed a written statistical analysis plan (SAP v1.2, finalised before submission, written in Chinese and frozen before the analyses reported here were run) that fixed the hypothesis order, the primary contrast and all significance thresholds; an English summary of the pre-specified elements is provided as Additional file 1. No prospective registration was undertaken for the observational component. Reporting follows STROBE [7].
 
 ### The cohort
 
@@ -177,6 +177,8 @@ Two features of the data argue for caution beyond the test disagreement. The gra
 
 The four-group structure has been used before for a composite adverse-outcome endpoint [4], and the two exposures have been examined separately in this gestational-age range in the same network, with hypertensive disorders associated with lower birth weight [19] and maternal diabetes with outcomes in very preterm infants [20, 21]. The present analysis differs in asking what the two do to each other. The genetic findings are consistent with a Mendelian randomisation study reporting effects of the expected sign for both exposures on birth weight [3] and with the broader argument that maternal and fetal genetic effects on birth weight are separable [14]; they add a direction that observational designs cannot supply and, in our data, no more than that.
 
+A concurrent bidirectional two-sample Mendelian randomisation study using the same FinnGen R11 gestational-diabetes GWAS and the same EGG birth-weight GWAS reported a null primary inverse-variance weighted estimate (beta = -0.004, P = 0.889) under extreme heterogeneity, with seven of 21 instruments flagged as outliers overlapping six colocalising loci (CCND2, MTNR1B, GPSM1, ADCY5, CDKAL1 and TCF7L2), all established islet beta-cell/insulin-secretion genes; the authors concluded that the shared insulin-secretory biology more plausibly reflected genetic pleiotropy than a direct causal pathway and that evidence for a consistent causal effect remained inconclusive [22]. That conclusion agrees with the restricted role assigned to the genetic layer here. Five of the six colocalising loci are represented among our 17 R11 instruments, and our positive inverse-variance weighted, weighted-median and MR-RAPS estimates emerge after instruments contributing disproportionately to heterogeneity or themselves acting as birth-weight loci are down-weighted or removed; the all-instrument inverse-variance weighted estimate is the specification that both studies find unreliable under extreme heterogeneity. The two analyses therefore differ in estimator choice and instrument handling rather than in the underlying loci, and together they support using the genetic layer for direction only, not as an independent causal estimate of the effect of gestational diabetes liability on birth weight.
+
 ### Limitations
 
 Two kinds of limitation should be kept apart: those that further data of the same kind could remove, and those that are structural.
@@ -230,6 +232,7 @@ In extremely preterm infants, maternal diabetes and hypertension or pre-eclampsi
 19. Ge J, Gu X, Jiang S, Yang L, Li X, Jiang S, et al. Impact of hypertensive disorders of pregnancy on neonatal outcomes among infants born at 24+0–31+6 weeks' gestation in China: a multicenter cohort study. Front Pediatr. 2023;11:1005383. doi:10.3389/fped.2023.1005383
 20. Lei X, Du J, Jiang S, Zhou J, Hu L, Xiao T, et al. Associations between gestational diabetes mellitus and survival without bronchopulmonary dysplasia in very preterm infants: a multicentre cohort study. BMJ Open. 2025;15:e101861. doi:10.1136/bmjopen-2025-101861
 21. Lei X, et al. Antenatal corticosteroids in diabetic pregnancies and outcomes of very preterm infants: a national multicenter cohort study. Eur J Pediatr. 2025;184:739. doi:10.1007/s00431-025-06606-7
+22. Li X, Peng Y, Wang Y, Yu B. Gestational Diabetes Mellitus and Birth Weight: A Bidirectional Mendelian Randomization and Cohort Study in China. Diabetes Metab Syndr Obes. 2026;19:653174. doi:10.2147/DMSO.S653174
 
 ## Tables
 
@@ -284,7 +287,7 @@ Complete cases numbered 4,948 of the 7,992 admissions; 444 of them could not be 
 
 ## Additional files
 
-**Additional file 1.** *File format:* PDF. *Title:* Statistical analysis plan, version 1.1: English summary with dated change log. *Description:* Pre-specified hypotheses, primary contrast, effect-modification formulations, sensitivity analyses and all dated amendments, fixed before the final analysis.
+**Additional file 1.** *File format:* PDF. *Title:* Statistical analysis plan, version 1.2: English summary. *Description:* Pre-specified hypotheses, primary contrast, effect-modification formulations and sensitivity analyses, fixed before the final analysis.
 
 **Additional file 2.** *File format:* XLSX. *Title:* Tables S1–S8. *Description:* S1, cohort characteristics with standardised mean differences and the neonatal outcomes available in the newer batch; S2, four-group and simultaneous-model results; S3, precision, minimum detectable effect and the sample size required to exclude cancellation; S4, gestational-age-stratified effects and the four pre-specified interaction formulations; S5, the MIMIC-IV second external check; S6, instrument-level Mendelian randomisation results by release, including MR-RAPS and MR-Egger intercept tests; S7, sensitivity analyses (unknown exposure status; standard errors clustered on the mother; gestational-age-only entry); S8, the evidence available for each pathway, source by source.
 

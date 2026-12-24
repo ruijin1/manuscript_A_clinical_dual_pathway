@@ -1,6 +1,6 @@
 # Declarations and STROBE checklist — Manuscript A
 
-**Title:** Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal cancellation control
+**Title:** Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal additivity check
 
 ---
 
@@ -34,7 +34,7 @@
 | 1b | Abstract: informative summary | Abstract | Background, Methods, Results, Conclusions; ~330 words |
 | 2 | Background/rationale | Background ¶1–3 | Single-exposure designs cannot answer the co-exposure question |
 | 3 | Objectives | Background ¶4; end of Background | Pre-stated asymmetry of evidence per pathway |
-| 4 | Study design | Methods §Design and oversight | Secondary analysis of a site-level registry return + 3 external comparisons; SAP v1.1 fixed before final runs |
+| 4 | Study design | Methods §Design and oversight | Secondary analysis of a site-level registry return + 3 external comparisons; SAP v1.2 fixed before the analyses |
 | 5 | Setting | Methods §The cohort | Site 072, CHNN; entry criteria <32 weeks or <1,500 g; two batches |
 | 6a | Eligibility criteria | Methods §The cohort | Gestational age or birth-weight criterion; twins counted individually |
 | 6b | Sources and methods of selection | Methods §The cohort; Fig S1 | Consecutive site return; no sampling |

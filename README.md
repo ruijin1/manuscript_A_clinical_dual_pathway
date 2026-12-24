@@ -6,7 +6,7 @@ Zenodo archive: **10.5281/zenodo.25527347** (v1.0, CC BY 4.0)
 
 This repository accompanies the manuscript:
 
-> Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal cancellation control
+> Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal additivity check
 
 ## Contents
 

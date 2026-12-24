@@ -4,7 +4,7 @@
 
 **Manuscript type:** Research article
 
-**Title:** Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal cancellation control
+**Title:** Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal additivity check
 
 **Authors:** Rui Jin, Xingyu Zhang, Shouhong Yang, Lu Xu, Yan Gao
 

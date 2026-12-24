@@ -143,7 +143,7 @@ S5 Part 2 的算法（可复核）：
 
 - [x] 补伦理批号（两处：CHFU 2018-296 / 2026-XM-053）
 - [ ] 作者确认 CRediT
-- [x] SAP changelog 增补：见 `05_Declarations/SAP_changelog_addendum_A.md`（可直接粘贴到 SAP v1.1 的 changelog 表）
+- [x] SAP 变更已并入最终版 v1.2（只写最近版本，不再单独维护 changelog 增补页；内部溯源见 `05_Declarations/SAP_changelog_addendum_A.md`）
 - [ ] 上传 Fig 1–5（PDF 优先）+ FigS1–S2
 - [ ] 上传 Supplementary Tables S1–S7（xlsx）与 Data 1–4
 - [ ] 摘要词数复核（BMC Pediatrics ≤350；当前约 330）

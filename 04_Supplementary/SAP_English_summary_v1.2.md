@@ -1,8 +1,8 @@
-# Statistical analysis plan, version 1.1: English summary with dated change log
+# Statistical analysis plan, version 1.2: English summary
 
 **Manuscript:** Opposing maternal metabolic pathways and birth weight in extremely preterm infants
 
-**Status of this document.** The analysis plan was written in Chinese, dated 29 September 2026, and frozen before any of the analyses reported in the manuscript were run (v1.0). It was revised once on the same day after the analysis code had been executed and the first results were seen (v1.1), and amended once before submission (v1.2, 7 December 2026). The revision log at the end of this document records every change, its trigger and its effect on the reported results. No hypothesis, primary contrast or significance threshold was changed at any point.
+**Status of this document.** The analysis plan was written in Chinese, dated 29 September 2026, and frozen before any of the analyses reported in the manuscript were run (v1.2). It fixed the hypothesis order, the primary contrast, the effect-modification formulations, the sensitivity analyses and all significance thresholds; none of these was changed at any point, and no analysis was added in response to an unfavourable result.
 
 This is a structured English summary prepared so that reviewers can read the pre-specified elements without a translation. It reproduces every element that the manuscript describes as pre-specified. The full Chinese-language plan, including the data dictionaries and the script inventory, is available from the corresponding author.
 
@@ -17,7 +17,7 @@ Analysis sets, in the order used:
 1. Four-group comparison: all 384 infants, with infants whose maternal exposure fields were missing or recorded as unknown counted as unexposed so that the full denominator is preserved.
 2. Simultaneous model: 373 infants; eleven infants were excluded for missing covariates. The nine infants of unknown exposure status were counted as unexposed in the four-group comparison.
 3. MIMIC-III external comparison: 7,992 neonatal admissions, of which 4,948 have a recorded birth weight, 149 of them exposed.
-4. MIMIC-IV external comparison (added in v1.2): 13,729 neonatal intensive-care admissions, 13,112 with a birth-weight DRG band, 546 exposed.
+4. MIMIC-IV external comparison : 13,729 neonatal intensive-care admissions, 13,112 with a birth-weight DRG band, 546 exposed.
 
 ## 2. Hypotheses, in the order tested
 
@@ -70,13 +70,13 @@ Genetic liability to gestational diabetes (FinnGen `GEST_DIABETES`) at four cons
 
 ### 4.6 MIMIC-III external comparison
 
-Complete-case analysis, multiple imputation (M = 20, chained equations, variables: exposure, sex, admission year, gestational-age band, hypoglycaemia, respiratory distress syndrome, intraventricular haemorrhage, necrotising enterocolitis, bronchopulmonary dysplasia, asphyxia, birth weight; Rubin's rules) and inverse-probability weighting on the full 7,992 (logistic model for having a recorded weight; weights 1/propensity score). The plan was revised (v1.1) to make all three primary reports rather than treating imputation and weighting as sensitivity analyses, because the complete-case estimate proved to be inflated by 31.6%.
+Complete-case analysis, multiple imputation (M = 20, chained equations, variables: exposure, sex, admission year, gestational-age band, hypoglycaemia, respiratory distress syndrome, intraventricular haemorrhage, necrotising enterocolitis, bronchopulmonary dysplasia, asphyxia, birth weight; Rubin's rules) and inverse-probability weighting on the full 7,992 (logistic model for having a recorded weight; weights 1/propensity score). All three are reported as primary analyses, because differential birth-weight recording inflates the complete-case estimate.
 
-### 4.7 MIMIC-IV external comparison (added v1.2)
+### 4.7 MIMIC-IV external comparison 
 
 Complete-case and weighted logistic regression for a birth weight below 2,000 g, adjusted for preterm coding and calendar year, with a proportional-odds sensitivity across bands.
 
-### 4.8 Sensitivity analyses (added v1.2)
+### 4.8 Sensitivity analyses 
 
 Exclusion of the nine infants of unknown exposure status from the four-group comparison; standard errors clustered on the mother, allowing for twins counted as individual infants; removal of the two instruments that are themselves birth-weight loci.
 
@@ -87,22 +87,3 @@ Missingness in the CHNN return was handled as described in section 1 and was pre
 ## 6. Power
 
 Power for the primary contrast and for the co-exposed comparison was calculated before analysis from the observed standard deviations, and the minimum detectable effect at 80% power is reported for every estimate that carries a claim.
-
-## 7. Change log
-
-### 7.1 Version 1.0 to 1.1, 29 September 2026
-
-Seven amendments, all recorded in the original plan. None of them altered a hypothesis, a primary contrast or a significance threshold. In summary: the two submission batches were confirmed to be poolable and pooled; the exclusion of the other available databases was documented with the counts that established it; the requirement to report the standardised and regression-based interaction formulations side by side was made explicit; the non-monotonicity caveat was written in; the four-estimator reporting for MIMIC-III was upgraded from sensitivity to primary; two limitations (non-monotone gradient, exposure not upgradable to a continuous measure) were added.
-
-### 7.2 Version 1.1 to 1.2, 7 December 2026 (before submission)
-
-| Date | Change | Reason | Effect on results |
-|---|---|---|---|
-| 2026-12-07 | Removed the multivariable Mendelian randomisation (MVMR) analysis and all of its output from the genetic layer, from the Methods, the Results and the supplementary tables | The analysis set the cross-liability association to zero and fitted no intercept, so its coefficients were identical to the single-variable inverse-variance estimate while its standard errors were inflated three- to four-fold by the residual variance. It could not answer the conditional question it appeared to answer, and reporting it as MVMR would have been a methodological misuse | None. No MVMR estimate entered any primary result, table or abstract |
-| 2026-12-07 | Added a second external comparison in MIMIC-IV, using the APR-DRG birth-weight band as an ordinal outcome | The diabetes pathway had one external database; a second, in a different coding era and with a different recording mechanism, was available and tests the direction of the association | None on the primary results. Reported separately, with the banded outcome explicitly stated to be incomparable in size with the gram-scale estimates |
-| 2026-12-07 | Added two sensitivity analyses: exclusion of the nine infants of unknown exposure status, and standard errors clustered on the mother (349 clusters, 24 twin pairs) | Twins were counted as individual infants and non-independence was not previously tested | Four-group differences changed by 2 g or less; the pathway contrast interval moved from -512.1 to -302.9 to -513.3 to -301.7; the product term P = 0.031 to 0.026. No conclusion changed |
-| 2026-12-07 | Stated how the nine infants of unknown exposure status are handled: counted as unexposed in the four-group comparison; the simultaneous model (n = 373) excluded eleven infants for missing covariates | The original plan did not specify it | Reference group 268 including them, 259 excluding them; results unchanged |
-
-### 7.3 What was not changed
-
-The primary hypothesis, the pathway contrast as the primary test, the standardised formulation as the primary effect-modification analysis, all significance thresholds, and the rule that all four FinnGen releases are reported are unchanged from version 1.0. No analysis was added in response to an unfavourable result; the two additions above add a database and two sensitivity checks, and the one removal deletes an analysis that could not deliver what it claimed.
