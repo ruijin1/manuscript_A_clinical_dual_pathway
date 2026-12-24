@@ -1,6 +1,6 @@
 # Code for Manuscript A
 
-**Title:** Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal additivity check
+**Title:** Maternal diabetes and hypertensive disorders of pregnancy and birth weight in extremely preterm infants: a four-group within-cohort contrast
 
 Python 3.13. Dependencies: numpy, pandas, scipy, statsmodels, scikit-learn, matplotlib, openpyxl.
 

@@ -1,6 +1,6 @@
 # Statistical analysis plan, version 1.2: English summary
 
-**Manuscript:** Opposing maternal metabolic pathways and birth weight in extremely preterm infants
+**Manuscript:** Maternal diabetes and hypertensive disorders of pregnancy and birth weight in extremely preterm infants
 
 **Status of this document.** The analysis plan was written in Chinese, dated 29 September 2026, and frozen before any of the analyses reported in the manuscript were run (v1.2). It fixed the hypothesis order, the primary contrast, the effect-modification formulations, the sensitivity analyses and all significance thresholds; none of these was changed at any point, and no analysis was added in response to an unfavourable result.
 

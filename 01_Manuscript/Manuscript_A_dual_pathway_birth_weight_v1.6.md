@@ -1,4 +1,4 @@
-# Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal additivity check
+# Maternal diabetes and hypertensive disorders of pregnancy and birth weight in extremely preterm infants: a four-group within-cohort contrast
 
 Rui Jin¹*†, Xingyu Zhang¹, Shouhong Yang¹, Lu Xu¹ and Yan Gao¹†
 
@@ -20,7 +20,7 @@ Rui Jin¹*†, Xingyu Zhang¹, Shouhong Yang¹, Lu Xu¹ and Yan Gao¹†
 
 **Results.** Birth weight was 1,417 ± 349 g in the reference group, 1,561 ± 322 g with diabetes only (+144.5 g, 95% CI 37.5 to 251.4), 1,232 ± 248 g with hypertension or pre-eclampsia only (−184.8 g, −262.1 to −107.5) and 1,446 ± 306 g with both (+29.0 g, −114.7 to +172.8). Together they kept opposite signs (+146.0 and −261.5 g), a pathway contrast of −407.5 g (95% CI −512.1 to −302.9; E-value 4.28). The co-exposed group lay 69.4 g from the additivity prediction, compatible with cancellation; excluding it would need about 167 such infants. The corrected MIMIC-III effect was +480 to +500 g; in MIMIC-IV, with birth weight as an administrative band, 546 exposed infants had an odds ratio of 0.47 below 2,000 g. Genetic liability was positive in all releases. The diabetes effect was smaller below 32 weeks (pooled d 0.42 vs 1.03; difference 0.61, 0.31 to 0.91), significant only on the standardised scale (P = 1 × 10⁻⁴ and 0.027 for the two standardised contrasts), with neither regression interaction reaching significance (P = 0.051 and 0.214).
 
-**Conclusions.** Maternal diabetes and hypertension or pre-eclampsia act as opposing, largely independent pathways whose effects are compatible with mutual cancellation. The claim rests on a within-cohort contrast, not the co-exposed group; the gestational-age gradient remains directional.
+**Conclusions.** Maternal diabetes and hypertension or pre-eclampsia were associated with birth weight in opposite directions and remained independent when entered in one model, a pattern compatible with mutual cancellation. The claim rests on a within-cohort contrast, not the co-exposed group; the gestational-age gradient remains directional.
 
 **Keywords:** birth weight; gestational diabetes; pre-eclampsia; extremely preterm infants; effect modification; additivity; four-group design
 

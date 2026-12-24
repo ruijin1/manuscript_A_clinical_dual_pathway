@@ -1,4 +1,4 @@
-# Analysis code: Opposing maternal metabolic pathways and birth weight in extremely preterm infants
+# Analysis code: Maternal diabetes and hypertensive disorders of pregnancy and birth weight in extremely preterm infants
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25527347.svg)](https://doi.org/10.5281/zenodo.25527347)
 
@@ -6,7 +6,7 @@ Zenodo archive: **10.5281/zenodo.25527347** (v1.0, CC BY 4.0)
 
 This repository accompanies the manuscript:
 
-> Opposing maternal metabolic pathways and birth weight in extremely preterm infants: a four-group dual-pathway analysis with an internal additivity check
+> Maternal diabetes and hypertensive disorders of pregnancy and birth weight in extremely preterm infants: a four-group within-cohort contrast
 
 ## Contents
 
