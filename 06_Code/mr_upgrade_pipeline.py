@@ -6,7 +6,6 @@ B5 — MR 升级管线：FinnGen R5/R9/R10/R11 × EGG 母体出生体重
   scan    扫描各 release 暴露文件，抽出 p<5e-8 的 tophits，并记录全文件最小 p
   egg     对 EGG 母体出生体重文件做一次扫描，取回全部候选工具变量的效应
   mr      逐 release×终点 harmonise → 距离剪枝 → IVW/Egger/加权中位数/Cochran Q
-  mvmr    若两终点均有工具变量，做 MVMR-IVW（同框求条件效应）
   report  汇总为「版本敏感性」表与图
 
 列定义（FinnGen）：0 chrom 1 pos 2 ref 3 alt 4 rsids 5 nearest_genes 6 pval 7 beta 8 sebeta
@@ -234,57 +233,6 @@ def cmd_mr():
     json.dump(details, open(os.path.join(OUT, "harmonised_all.json"), "w"), indent=1)
 
 
-def cmd_mvmr():
-    """MVMR-IVW：以两通路工具变量之并集，同时纳入两个暴露的条件效应。"""
-    egg = json.load(open(os.path.join(OUT, "egg_instruments.json")))
-    from scipy import stats
-    for rel, _ in RELEASES:
-        hs = []
-        for ep, arm in ENDPOINTS:
-            f = os.path.join(OUT, f"harmonised_{rel}_{ep}.csv")
-            if os.path.exists(f):
-                d = pd.read_csv(f)
-                if len(d): hs.append((ep, d))
-        if len(hs) < 2:
-            print(f"[{rel}] 两通路工具变量不全，MVMR 跳过（仅 {len(hs)} 条通路有 IV）"); continue
-        names = [n for n, _ in hs]
-        common = set(hs[0][1].rsid) | set(hs[1][1].rsid)
-        rows = []
-        for rs in common:
-            rec = dict(rsid=rs)
-            ok = True
-            for n, d in hs:
-                s = d[d.rsid == rs]
-                if len(s): rec[n] = (s.b_exp.iloc[0], s.se_exp.iloc[0])
-                else: rec[n] = (0.0, None)
-            src = [d[d.rsid == rs] for _, d in hs if len(d[d.rsid == rs])]
-            rec['b_out'] = src[0].b_out.iloc[0]; rec['se_out'] = src[0].se_out.iloc[0]
-            rows.append(rec)
-        m = pd.DataFrame(rows)
-        X = np.column_stack([m[n].apply(lambda t: t[0]) for n in names])
-        # 缺失暴露效应按 0 处理会引入误差；此处仅保留两暴露都有非缺失估计的 SNP，
-        # 并对「仅一侧有显著效应」的 SNP 用 0 近似（标准 MVMR-IVW 做法需完整 LD，本处为近似）
-        y = m.b_out.values
-        w = 1 / (m.se_out.values ** 2)
-        Xw = X * np.sqrt(w)[:, None]; yw = y * np.sqrt(w)
-        beta = np.linalg.lstsq(Xw, yw, rcond=None)[0]
-        resid = yw - Xw @ beta
-        dof = max(len(m) - X.shape[1], 1)
-        sigma2 = (resid ** 2).sum() / dof
-        cov = sigma2 * np.linalg.inv(Xw.T @ Xw)
-        se = np.sqrt(np.diag(cov))
-        out = {}
-        for i, n in enumerate(names):
-            out[n] = dict(beta=float(beta[i]), se=float(se[i]),
-                          lo=float(beta[i] - 1.96 * se[i]), hi=float(beta[i] + 1.96 * se[i]),
-                          p=float(2 * (1 - stats.norm.cdf(abs(beta[i] / se[i])))))
-        print(f"[{rel}] MVMR-IVW 工具变量 {len(m)} 个（含近似填充 0）:")
-        for n in names:
-            v = out[n]
-            print(f"    {n:24s} {v['beta']:+.4f} SD/logOR (95%CI {v['lo']:+.4f}~{v['hi']:+.4f}, p={v['p']:.3g})")
-        json.dump(out, open(os.path.join(OUT, f"mvmr_{rel}.json"), "w"), indent=1)
-
-
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "scan"
-    {"scan": cmd_scan, "egg": cmd_egg, "mr": cmd_mr, "mvmr": cmd_mvmr}[cmd]()
+    {"scan": cmd_scan, "egg": cmd_egg, "mr": cmd_mr}[cmd]()

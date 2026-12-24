@@ -13,8 +13,6 @@ scan = pd.read_csv(os.path.join(OUT, "scan_summary.csv"))
 mr = pd.read_csv(os.path.join(OUT, "mr_version_sensitivity.csv"))
 scan = scan.rename(columns={"n_tophits": "n_tophits_scan"})
 mr = mr.rename(columns={"n_tophits": "n_tophits_used"})
-mv = {r: json.load(open(os.path.join(OUT, f"mvmr_{r}.json")))
-      for r in ["R9", "R10", "R11"] if os.path.exists(os.path.join(OUT, f"mvmr_{r}.json"))}
 rels = ["R5", "R9", "R10", "R11"]
 
 # ---------- 表 ----------
@@ -132,10 +130,6 @@ with open("mr_upgrade_run_log.txt", "w", encoding="utf-8") as f:
                 f"({r.ivw_lo:+.4f}~{r.ivw_hi:+.4f})  Q p={r.Q_p:.3g}  "
                 f"| 去 MHC k={int(r.k_noMHC)} IVW={r.ivw_noMHC:+.4f} ({r.ivw_noMHC_lo:+.4f}~{r.ivw_noMHC_hi:+.4f}) Q p={r.Q_noMHC_p:.3g} "
                 f"| 加权中位数={r.wmed:+.4f} | Egger 斜率={r.egger_slope:+.4f} 截距 p={r.egger_int_p:.3g}\n")
-    f.write("\n【MVMR-IVW（两通路同框，条件效应）】\n")
-    for rel, d in mv.items():
-        for k, v in d.items():
-            f.write(f"  {rel} {k:24s} {v['beta']:+.4f} ({v['lo']:+.4f}~{v['hi']:+.4f}) p={v['p']:.3g}\n")
     f.write("\n【稳健性：剔除驱动异质性的工具变量后（本稿 MR 主结果）】\n")
     f.write("  方法：迭代剔除对 Cochran Q 贡献最大的工具变量，直至 Q p > 0.05（MR-PRESSO 式）；\n"
             "        同一剔除集下重估固定效应与随机效应 IVW。\n")
@@ -145,7 +139,5 @@ with open("mr_upgrade_run_log.txt", "w", encoding="utf-8") as f:
                 f"        全工具 FE IVW={r.ivw_fe_all:+.4f} ({r.fe_lo_all:+.4f}~{r.fe_hi_all:+.4f}) I²={r.I2_all:.0f}% Q p={r.Q_p_all:.2e}\n"
                 f"        剔离群 FE IVW={r.ivw_fe_robust:+.4f} ({r.fe_lo_robust:+.4f}~{r.fe_hi_robust:+.4f}) I²={r.I2_robust:.0f}% Q p={r.Q_p_robust:.3g}\n"
                 f"        剔离群 RE IVW={r.ivw_re_robust:+.4f} ({r.re_lo_robust:+.4f}~{r.re_hi_robust:+.4f})\n")
-    f.write("\n注意：MVMR 以两通路工具变量之并集为工具，未达显著的一侧按 0 填充（标准 MVMR-IVW 做法）；\n"
-            "      未纳入两暴露间的条件 LD 相关性，属近似实现。\n"
-            "      离群值剔除为数据驱动的稳健性分析（非预先指定），与全工具变量结果并列报告。\n")
+    f.write("\n注意：离群值剔除为数据驱动的稳健性分析（非预先指定），与全工具变量结果并列报告。\n")
 print("[log] mr_upgrade_run_log.txt")
